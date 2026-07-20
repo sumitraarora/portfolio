@@ -1,0 +1,5 @@
+items:
+  - title: "Research notebook"
+    description: "Blog posts about various topics"
+    image: "/images/profile.jpg"
+    link: "/notebook/"

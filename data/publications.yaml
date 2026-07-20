@@ -1,0 +1,14 @@
+papers:
+  - title: "Agentic Hedging in Zero-G Ports"
+    summary: >
+      Simulates cargo-insurance strategies using cooperative RL pilots.
+    coauthors_label: "Collaborators"
+    coauthors:
+      - name: "Eli Vega"
+        url: "https://eli-vega.space"
+      - name: "Mira Chen"
+    image: "/images/profile.jpg"
+    tags: ["RL", "finance"]
+    links:
+      - label: "Preprint"
+        url: "https://example.com/zero-g.pdf"

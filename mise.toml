@@ -1,0 +1,12 @@
+[tools]
+hugo = "latest"
+go = "latest"
+"npm:dart-sass" = "latest"
+
+[tasks.build]
+description = "Build the site for production"
+run = "hugo"
+
+[tasks.server]
+description = "Start local hugo server"
+run = "hugo server"

@@ -1,0 +1,64 @@
+baseURL = "http://localhost:1313/"
+locale = "en-us"
+title = "Dr. Sumitra"
+theme = "celadon"
+enableRobotsTXT = true
+
+[params.homepage]
+sections = ["hero", "news", "publications", "notebook"]
+
+[params.homepage.hero]
+enabled = true
+title = "About"
+layout = "hero"
+
+[params.homepage.news]
+enabled = true
+title = "News"
+layout = "news"
+limit = 5
+
+[params.homepage.publications]
+enabled = true
+title = "Publications"
+layout = "cards"
+limit = 5
+
+[params.homepage.notebook]
+enabled = true
+title = "Notebook"
+layout = "grid"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        enableInShortcodes = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [
+            ["\\[", "\\]"],
+            ["$$", "$$"]
+          ]
+          inline = [
+            ["\\(", "\\)"],
+            ["$", "$"]
+          ]
+  [markup.highlight]
+    style = "friendly"
+    noClasses = false
+    lineNos = true
+    guessSyntax = true
+
+# ---------------------------------------------------------
+# CASCADING DEFAULTS
+# This applies settings to ALL files in the 'content' folder
+# ---------------------------------------------------------
+
+[[cascade]]
+  layout = "single"      # 1. The Rule: Use single.html
+  [cascade.target]
+    path = "/**"         # 2. The Scope: Inside any folder (** = "Recursive" - go as deep as you want)
+    kind = "page"        # 3. The Filter: But ONLY for regular text files (not list nor home pages)
