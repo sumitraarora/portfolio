@@ -1,4 +1,4 @@
-baseURL = "http://localhost:1313/"
+baseURL = "https://portfolio-1mb.pages.dev/"
 locale = "en-us"
 title = "Dr. Sumitra"
 theme = "celadon"
